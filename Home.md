@@ -1,6 +1,6 @@
 Welcome to the MultiAgents wiki!
 
-Multi Agent Surveillance
+**Multi Agent Exploration**
 
 General process:
 http://ceur-ws.org/Vol-408/Paper08.pdf
